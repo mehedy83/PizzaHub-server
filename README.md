@@ -2,7 +2,8 @@
 
 Backend API for **PizzaHub**, a pizza ordering & delivery platform where customers discover local pizza shops, browse menus and place orders; vendors (restaurants) publish menu items and manage incoming orders; and admins manage users, review menu items and monitor subscription transactions. Vendors can upgrade to a **Premium** subscription (Stripe Checkout) for unlimited active menu items, a Premium badge and featured homepage placement.
 
-- **Live website:** _to be added after deployment_
+- **Live website:** https://pizzahub-mmhs.vercel.app
+- **Live server API:** https://pizzahub-server-c0er.onrender.com
 - **Client repository:** https://github.com/mehedy83/PizzaHub-client
 - **Server repository:** https://github.com/mehedy83/PizzaHub-server
 
